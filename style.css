@@ -198,21 +198,39 @@ h2{font-size:clamp(64px,26vw,150px)}
 .end .im::after{background:linear-gradient(#12050900 78%,#120509)}
 .end .tx{padding-inline:20px;margin-top:-16vw;position:relative}
 }
-@media(max-aspect-ratio:2/3){
-.hero{min-height:max(100svh,calc(178vw + 165px))}
-.hero picture{inset:0 0 auto;height:178vw}
-.hero picture img{object-position:50% 0}
-.hero::before{background:linear-gradient(#0a040600 120vw,#0a0406b3 146vw,#0a0406 176vw)}
-.hero .mark{top:11px;font-size:14px}.hero .mark svg{height:17px}
-.hero .tx{grid-template-columns:minmax(0,1fr);gap:14px;padding-bottom:28px}
-.hero .tx p{font-size:16px;line-height:1.5}
-h1{font-size:25vw}
-}
-@media(min-aspect-ratio:2/3) and (max-aspect-ratio:5/4){
+/* squarish windows: wide picture on top, title below */
+@media(max-aspect-ratio:5/4){
 .hero picture{inset:0 0 auto;height:min(100%,88vw)}
 .hero::before{background:linear-gradient(#0a040600 52vw,#0a0406b3 74vw,#0a0406 87vw)}
 }
-@media(min-aspect-ratio:2/3) and (max-aspect-ratio:1/1) and (max-width:600px){.hero .tx{grid-template-columns:minmax(0,1fr);gap:14px}}
+@media(max-aspect-ratio:1/1) and (max-width:600px){.hero .tx{grid-template-columns:minmax(0,1fr);gap:14px}}
+/* phones: tall picture sized so the whole headline fits the first screen */
+@media(max-width:560px) and (max-aspect-ratio:5/7){
+.hero{--ph:min(177.8vw,calc((100svh - 40vw - 14px)*1.25));padding-top:calc(var(--ph)*.8)}
+.hero picture{inset:0 auto auto calc(50% - var(--ph)*.2813);width:calc(var(--ph)*.5626);height:var(--ph)}
+.hero picture img{object-position:50% 0}
+.hero::before{background:linear-gradient(#0a040600 calc(var(--ph)*.67),#0a0406b3 calc(var(--ph)*.82),#0a0406 calc(var(--ph)*.98))}
+.hero .mark{top:11px;font-size:14px}.hero .mark svg{height:17px}
+.hero .tx{padding-bottom:28px}
+.hero .tx p{font-size:16px;line-height:1.5}
+h1{font-size:25vw}
+}
+@media(max-width:560px) and (min-aspect-ratio:107/200) and (max-aspect-ratio:5/7){
+.hero picture{-webkit-mask-image:linear-gradient(90deg,#0000,#000 10%,#000 90%,#0000);mask-image:linear-gradient(90deg,#0000,#000 10%,#000 90%,#0000)}
+}
+/* tablets held upright: the tall picture fills the first screen, the rose stays above the title */
+@media(min-width:561px) and (max-aspect-ratio:5/6){
+.hero{--ph:min(calc((100svh - 19.2vw - 40px)*1.48),max(100svh,177.8vw))}
+.hero picture{inset:0 auto auto calc(50% - var(--ph)*.2813);width:calc(var(--ph)*.5626);height:var(--ph)}
+.hero picture img{object-position:50% 0}
+.hero::before{background:linear-gradient(#0a040600 70%,#0a0406a6 86%,#0a0406)}
+.hero .tx{grid-template-columns:auto minmax(0,24em);gap:32px;padding-bottom:40px}
+h1{font-size:12vw}
+}
+@media(min-width:561px) and (min-aspect-ratio:17/25) and (max-aspect-ratio:5/6){
+.hero picture{-webkit-mask-image:linear-gradient(90deg,#0000,#000 13%,#000 87%,#0000);mask-image:linear-gradient(90deg,#0000,#000 13%,#000 87%,#0000)}
+}
+@media(min-width:561px) and (max-width:720px) and (max-aspect-ratio:5/6){.hero .tx{gap:24px;padding-bottom:32px}.hero .tx p{font-size:15px;line-height:1.45}}
 @media(max-width:560px) and (max-aspect-ratio:1/1){
 .top{grid-template-columns:repeat(2,minmax(0,1fr));height:auto}
 .top article{min-height:92vw}
@@ -295,18 +313,3 @@ h2{font-size:clamp(46px,8.4vw,84px)}
 .yrs span{animation:up linear both;animation-timeline:view();animation-range:entry 0% entry 90%}
 @keyframes up{from{transform:translateY(.5em)}to{transform:none}}
 }}
-/* tablets held upright: the tall picture fills the first screen, the rose stays above the title */
-@media(min-width:561px) and (max-aspect-ratio:5/6){
-.hero{min-height:100svh;--ph:min(calc((100svh - 19.2vw - 40px)*1.48),max(100svh,177.8vw))}
-.hero picture{inset:0 auto auto calc(50% - var(--ph)*.2813);width:calc(var(--ph)*.5626);height:var(--ph)}
-.hero picture img{object-position:50% 0}
-.hero::before{background:linear-gradient(#0a040600 70%,#0a0406a6 86%,#0a0406)}
-.hero .mark{top:22px;font-size:inherit}.hero .mark svg{height:24px}
-.hero .tx{grid-template-columns:auto minmax(0,24em);gap:32px;padding-bottom:40px}
-.hero .tx p{font-size:inherit;line-height:inherit}
-h1{font-size:12vw}
-}
-@media(min-width:561px) and (min-aspect-ratio:17/25) and (max-aspect-ratio:5/6){
-.hero picture{-webkit-mask-image:linear-gradient(90deg,#0000,#000 13%,#000 87%,#0000);mask-image:linear-gradient(90deg,#0000,#000 13%,#000 87%,#0000)}
-}
-@media(min-width:561px) and (max-width:720px) and (max-aspect-ratio:5/6){.hero .tx{gap:24px;padding-bottom:32px}.hero .tx p{font-size:15px;line-height:1.45}}
