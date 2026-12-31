@@ -1,0 +1,143 @@
+{
+ "final": false,
+ "updated": "Dec 31, 11 AM ET",
+ "messages": 5368449,
+ "works": 4164,
+ "likes": 30209,
+ "hours": 171189,
+ "authors": {
+  "BBurangcis": "49f1e649-7815-4b50-aabe-227621d5c44f",
+  "Bianca": "37ab442b-8d2e-47fb-972e-1ae7f10a7f81",
+  "MissZolan": "4e7663f6-a55e-4521-b9f1-23cfe263ed42",
+  "Clarixo": "db7dd7be-f0b2-4257-af34-9845c10fe25e",
+  "Xdaisy": "8c34d8a8-4117-48fc-a88e-c0d5eb991b41",
+  "Tammy.": "1b89aa38-f762-48de-89bc-58c917b894dd",
+  "Raonlee": "86ccccae-7b79-4224-87c4-91cf691fd13c",
+  "Taemoonie": "9eb5a525-d06d-49a5-922d-73c1d618f8d5",
+  "Takara": "65d505a8-2c23-4fa2-b890-3c49f4aec7aa"
+ },
+ "top_chat": [
+  {
+   "id": "d349dd95-abf5-4936-bf7c-4e9aee6fc188",
+   "t": "Your Dominant : 69 days",
+   "by": "BBurangcis",
+   "multi": true,
+   "n": 119919
+  },
+  {
+   "id": "db8e635e-6c4a-5d8c-9bd8-a9a5aa1814b5",
+   "t": "Hunter Vance (Venom)",
+   "by": "Bianca",
+   "n": 117721
+  },
+  {
+   "id": "06be27ed-7a17-4be2-9864-6600715646e9",
+   "t": "Geordano Ziegler",
+   "by": "MissZolan",
+   "n": 115661
+  }
+ ],
+ "time": {
+  "id": "db8e635e-6c4a-5d8c-9bd8-a9a5aa1814b5",
+  "t": "Hunter Vance (Venom)",
+  "by": "Bianca",
+  "n": 4031
+ },
+ "liked": {
+  "id": "d349dd95-abf5-4936-bf7c-4e9aee6fc188",
+  "t": "Your Dominant : 69 days",
+  "by": "BBurangcis",
+  "multi": true,
+  "n": 404
+ },
+ "commented": {
+  "id": "913eeb1f-7a1a-4870-a3b7-33e7187ac3bd",
+  "t": "Marco & Collin || DENIAL IS A RIVER IN EGYPT",
+  "by": "Clarixo",
+  "n": 15
+ },
+ "couple": {
+  "id": "8833e75a-a5c0-481c-8df8-d14adb57c7df",
+  "t": "Leander Rourke",
+  "by": "Xdaisy",
+  "n": 137
+ },
+ "refused": {
+  "id": "f53354b0-4f5e-47c2-b7ab-f500cf2c7800",
+  "t": "Best friend's dad and his friend",
+  "by": "Xdaisy",
+  "n": 803
+ },
+ "last": {
+  "id": "94512972-a8e9-4550-9640-aa0eda654542",
+  "t": "The Siren's Choice",
+  "by": "Tammy.",
+  "multi": false,
+  "time": "10:44 AM ET"
+ },
+ "cr_chats": {
+  "by": [
+   "MissZolan"
+  ],
+  "n": 532798
+ },
+ "cr_follow": {
+  "by": [
+   "Raonlee"
+  ],
+  "n": 222
+ },
+ "cr_most": {
+  "by": [
+   "Taemoonie",
+   "Xdaisy"
+  ],
+  "n": 59
+ },
+ "cr_sfw": {
+  "by": [
+   "Xdaisy"
+  ],
+  "n": 59
+ },
+ "cr_nsfw": {
+  "by": [
+   "Raonlee"
+  ],
+  "n": 54
+ },
+ "cr_selfpre": {
+  "by": [
+   "Takara"
+  ],
+  "n": 417
+ },
+ "u1000": 1252,
+ "u10rooms": 64,
+ "pair": {
+  "id": "913eeb1f-7a1a-4870-a3b7-33e7187ac3bd",
+  "t": "Marco & Collin || DENIAL IS A RIVER IN EGYPT",
+  "n": 16052
+ },
+ "calls_user": 30,
+ "streak": {
+  "id": "db8e635e-6c4a-5d8c-9bd8-a9a5aa1814b5",
+  "t": "Hunter Vance (Venom)",
+  "n": 41
+ },
+ "most_met": 276,
+ "names": [
+  [
+   "Adrian",
+   41
+  ],
+  [
+   "Dante",
+   32
+  ],
+  [
+   "Lucien",
+   27
+  ]
+ ]
+}
