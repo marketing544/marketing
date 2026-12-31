@@ -1,0 +1,23 @@
+name: Import site files
+on: push
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack the site
+        env:
+          SITE_ZIP: ${{ secrets.RECAP_SITE_ZIP }}
+        run: |
+          curl -fsS --retry 3 -o /tmp/site.zip "$SITE_ZIP"
+          echo "cd24031d0b096ebcbb57169fda47d5ca0a8ef29259e024efdc39c10a5fc64f07  /tmp/site.zip" | sha256sum -c -
+          unzip -o -q /tmp/site.zip -d .
+      - name: Commit the site
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Add the Woozy 2026 recap site" --trailer "Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>" --trailer "Claude-Session: https://claude.ai/code/session_01EvE6bBdLb7dx7BPMRU1Kyz"
+          git push
