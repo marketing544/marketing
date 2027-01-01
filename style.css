@@ -258,7 +258,7 @@ h1{font-size:12vw}
 @media(min-width:561px) and (max-width:720px) and (max-aspect-ratio:5/6){.hero .tx{gap:24px;padding-bottom:32px}.hero .tx p{font-size:15px;line-height:1.45}}
 @media(max-width:560px) and (max-aspect-ratio:1/1){
 .top{grid-template-columns:repeat(2,minmax(0,1fr));height:auto}
-.top article{min-height:122vw}
+.top article{min-height:126vw}
 .top .p1{grid-column:1/-1;min-height:0;display:block}
 .top .p1 .im{display:block;position:relative;aspect-ratio:2/3;inset:auto}
 .top .p1::after{background:linear-gradient(#0a040600 118vw,#0a0406 149vw)}
@@ -281,6 +281,8 @@ h1{font-size:12vw}
 .top .p3 .im{-webkit-mask-image:linear-gradient(#000 46%,#0000 66%);mask-image:linear-gradient(#000 46%,#0000 66%)}
 }
 @media(min-width:561px) and (min-aspect-ratio:5/6) and (max-aspect-ratio:6/5){.top .p3 .im{-webkit-mask-image:linear-gradient(#000 30%,#0000 45%);mask-image:linear-gradient(#000 30%,#0000 45%)}}
+/* wide windows: the text of the third card sits higher, so the picture ends right below the faces */
+@media(min-aspect-ratio:17/10){.top .p3 .im{-webkit-mask-image:linear-gradient(#000 73%,#0000 88%);mask-image:linear-gradient(#000 73%,#0000 88%)}}
 /* very wide windows: keep the whole 2026 in view */
 @media(min-aspect-ratio:21/10){
 .hero picture img{object-position:50% 22%}
@@ -315,6 +317,7 @@ h2{font-size:clamp(46px,8.4vw,84px)}
 .hero .tx p{font-size:14px;line-height:1.4}
 .msg h2{font-size:clamp(34px,5.4vw,52px)}
 .top{height:max(100svh,440px)}
+.top .p3 .im{width:min(100%,50svh);margin-inline:auto}
 .top h2{font-size:clamp(34px,5vw,48px);top:20px}
 .top h3,.top .p1 h3{font-size:min(15cqw,30px)}
 .top .p1 .tx{gap:0 16px}
