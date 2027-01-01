@@ -1,7 +1,7 @@
 {
  "final": false,
- "updated": "Dec 31, 11 AM ET",
- "messages": 5368449,
+ "updated": "Dec 31, 11 AM ET (messages: 8:30 PM ET)",
+ "messages": 11025092,
  "works": 4164,
  "likes": 30209,
  "hours": 171189,
@@ -14,7 +14,8 @@
   "Tammy.": "1b89aa38-f762-48de-89bc-58c917b894dd",
   "Raonlee": "86ccccae-7b79-4224-87c4-91cf691fd13c",
   "Taemoonie": "9eb5a525-d06d-49a5-922d-73c1d618f8d5",
-  "Takara": "65d505a8-2c23-4fa2-b890-3c49f4aec7aa"
+  "Takara": "65d505a8-2c23-4fa2-b890-3c49f4aec7aa",
+  "SpicyChatRae": "59cfda14-53a5-4036-bbf3-ec514d5a6759"
  },
  "top_chat": [
   {
@@ -22,19 +23,19 @@
    "t": "Your Dominant : 69 days",
    "by": "BBurangcis",
    "multi": true,
-   "n": 119919
+   "n": 255508
   },
   {
    "id": "db8e635e-6c4a-5d8c-9bd8-a9a5aa1814b5",
    "t": "Hunter Vance (Venom)",
    "by": "Bianca",
-   "n": 117721
+   "n": 235595
   },
   {
    "id": "06be27ed-7a17-4be2-9864-6600715646e9",
    "t": "Geordano Ziegler",
    "by": "MissZolan",
-   "n": 115661
+   "n": 231929
   }
  ],
  "time": {
@@ -79,7 +80,7 @@
   "by": [
    "MissZolan"
   ],
-  "n": 532798
+  "n": 1086990
  },
  "cr_follow": {
   "by": [
@@ -112,8 +113,8 @@
   ],
   "n": 417
  },
- "u1000": 1252,
- "u10rooms": 64,
+ "u1000": 1290,
+ "u10rooms": 66,
  "pair": {
   "id": "913eeb1f-7a1a-4870-a3b7-33e7187ac3bd",
   "t": "Marco & Collin || DENIAL IS A RIVER IN EGYPT",
@@ -125,7 +126,7 @@
   "t": "Hunter Vance (Venom)",
   "n": 41
  },
- "most_met": 276,
+ "most_met": 285,
  "names": [
   [
    "Adrian",
