@@ -75,12 +75,17 @@ let lo=1,hi=60;for(let i=0;i<20;i++){const m=(lo+hi)/2;grid(m).length>=n?lo=m:hi
 const p=grid(lo);while(p.length>n)p.splice(R()*p.length|0,1);return[p,lo]};
 
 const lights=()=>{const sec=$('#msg'),cv=$('canvas',sec),[x,W,H]=cx(cv),n=Math.round(D.messages/1000),s=f(D.messages),tall=W<H*.8;
-const lines=tall?s.split(',').map((q,i,a)=>i<a.length-1?q+',':q):[s],capH=$('.cap',sec).offsetHeight,pad=Math.max(W*.05,20);
+const pad=Math.max(W*.05,20),top=tall?26:40,free=$('.cap',sec).offsetTop-top-(tall?24:36);
 // some browsers may refuse the width keyword here, so fall back to the plain font
 const font=(c,z)=>{c.font=`condensed ${z}px "League Gothic"`;if(!/League/.test(c.font))c.font=`${z}px "League Gothic"`};
-const [p,g]=inside(W,H,c=>{font(c,100);const wide=Math.max(...lines.map(l=>c.measureText(l).width)),top=tall?26:40,free=H-capH-top-(tall?64:90);
-let z=Math.min(100*(W-2*pad)/wide,free/((lines.length-1)*.88+.735));font(c,z);c.fillStyle='#fff';c.textBaseline='alphabetic';c.textAlign=tall?'right':'center';
-lines.forEach((l,i)=>{const m=c.measureText(l);c.fillText(l,tall?W-pad:W/2,top+(tall?0:(free-z*.735)/2)+z*(.72+.88*i))})},n);
+// one line across the whole width. On upright screens the digits also stretch upward to fill the height;
+// their horizontal bars are then thinned back to match the stems, and the commas keep their shape
+const [p,g]=inside(W,H,c=>{font(c,100);const up=c.measureText('0369').actualBoundingBoxAscent/100,dn=c.measureText(',').actualBoundingBoxDescent/100,z=Math.min(100*(W-2*pad)/c.measureText(s).width,free/(up+dn));
+const k=Math.min(2.6,Math.max(1,(free/z-dn*1.3)/up)),q=Math.min(k,1.3),e=z*.045*(k-1),y=top+(free+z*(up*k-dn*q))/2;
+font(c,z);c.fillStyle='#fff';c.textBaseline='alphabetic';const x0=(W-c.measureText(s).width)/2;
+[...s].forEach((h,i)=>{const u=x0+c.measureText(s.slice(0,i)).width,put=(k,y)=>{c.setTransform(1,0,0,k,u,y);c.fillText(h,0,0)};
+c.save();c.beginPath();c.rect(u,0,c.measureText(h).width,H);c.clip();
+if(h===',')put(q,y);else{const t=k+2*e/(up*z);put(t,y+2*e);c.globalCompositeOperation='destination-in';put(t,y)}c.restore()});},n);
 const inks=['#fff6e2','#ffe2a8','#ffc566','#ff9a4d','#ff7d94'].map(c=>{const o=document.createElement('canvas');o.width=o.height=32;const q=o.getContext('2d'),r=q.createRadialGradient(16,16,0,16,16,16);r.addColorStop(0,'#fff');r.addColorStop(.28,c);r.addColorStop(.5,c+'55');r.addColorStop(1,c+'00');q.fillStyle=r;q.fillRect(0,0,32,32);return o});
 x.globalCompositeOperation='lighter';
 const L=p.map(([u,v])=>{const k=R(),z=g*(1+R()*1.15);return{u:u-z/2+(R()-.5)*g*.3,v:v-z/2+(R()-.5)*g*.3,z,a:.55+R()*.45,k:inks[k<.3?0:k<.6?1:k<.82?2:k<.93?3:4],x:R()*W,y:H*(.12+R()*.9),d:R()*900,w:R()*6.3}});
