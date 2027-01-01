@@ -31,6 +31,7 @@ h1 span{display:block}
 /* messages in lights */
 .msg{background:var(--ink)}
 .msg canvas{position:absolute;inset:0;width:100%;height:100%}
+.msg .cap p{text-wrap:balance}
 .msg .cap{position:absolute;left:max(5vw,20px);bottom:clamp(28px,5vh,56px);max-width:30em;display:grid;gap:10px}
 .msg h2{font-size:clamp(48px,6.4vw,92px)}
 .glint{position:absolute;width:26px;height:26px;margin:-13px;background:radial-gradient(closest-side,#fff,#fff0 22%),linear-gradient(90deg,#fff0,#fff6e0 50%,#fff0) 50%/100% 1.5px no-repeat,linear-gradient(#fff0,#fff6e0 50%,#fff0) 50%/1.5px 100% no-repeat;transform:scale(.4)}
@@ -50,7 +51,7 @@ h1 span{display:block}
 .top .p1 .tx{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 28px;align-items:end}
 .top .p1 .lab{grid-column:1/-1}
 .top .p1 .by+p{margin-top:10px}
-.top .p1 .n{font-size:min(37cqw,30svh);margin-bottom:0}
+.top .p1 .n{font-size:min(34.5cqw,30svh);margin-bottom:0}
 .top h2{position:absolute;z-index:2;top:clamp(28px,5vh,48px);left:max(5vw,20px);width:min(5.4em,60vw);font-size:clamp(52px,6vw,88px)}
 
 /* time */
@@ -122,6 +123,18 @@ h1 span{display:block}
 .cr li{display:grid;gap:8px;align-content:start;border-top:3px solid;padding-top:12px}
 .cr .fit{display:block;white-space:nowrap;line-height:.84;padding-bottom:.1em;width:max-content;font-size:80px;text-decoration:none}
 .cr a.fit:hover{color:var(--blood)}
+
+/* the newcomers' friend */
+.gd{background:#041320;display:grid;align-items:end;padding-top:max(44svh,260px)}
+.gd canvas{position:absolute;inset:0;width:100%;height:100%}
+.gd .tx{position:relative;display:grid;grid-template-columns:auto auto minmax(0,1fr);gap:14px 3.4vw;align-items:end;padding:0 max(5vw,20px) clamp(28px,5vh,56px)}
+.gd .ct{display:contents}
+.gd .lab{grid-column:1/-1}
+.gd h2,.gd .n{font-size:min(16.4vw,36svh);line-height:.78;padding-bottom:.1em;width:max-content;white-space:nowrap}
+.gd h2{color:#fff}
+.gd .n{color:#ffd98a}
+.gd h2 a{text-decoration:none}.gd h2 a:hover{color:var(--gold)}
+.gd .ct p:last-child{max-width:25em;padding-bottom:1em}
 
 /* records */
 .rec{background:#14060a;display:grid;gap:clamp(32px,5vw,56px);align-content:center}
@@ -205,6 +218,8 @@ h2{font-size:clamp(64px,26vw,150px)}
 .end.pad{padding-top:0;padding-inline:0}
 .end .im::after{background:linear-gradient(#12050900 78%,#120509)}
 .end .tx{padding-inline:20px;margin-top:-16vw;position:relative}
+.gd{padding-top:max(44svh,84vw)}
+.gd .tx{grid-template-columns:minmax(0,1fr);gap:14px}
 }
 /* squarish windows: wide picture on top, title below */
 @media(max-aspect-ratio:5/4){
@@ -276,6 +291,12 @@ h1{font-size:12vw}
 .end.pad{padding-inline:max(5vw,50vw - 110svh)}
 .end .im{right:max(0px,50vw - 110svh);-webkit-mask-image:linear-gradient(90deg,#000 86%,#0000);mask-image:linear-gradient(90deg,#000 86%,#0000)}
 }
+/* tablets and sideways phones: name and number fill one row, the text goes below */
+@media(min-width:761px) and (max-aspect-ratio:1/1),(max-width:1100px) and (min-aspect-ratio:1/1){
+.gd .tx{grid-template-columns:auto 1fr}
+.gd h2,.gd .n{font-size:22.4vw}
+.gd .ct p:last-child{grid-column:1/-1;max-width:34em}
+}
 /* phones held sideways */
 @media(max-height:500px) and (min-aspect-ratio:1/1){
 body{font-size:15px}
@@ -300,6 +321,7 @@ h2{font-size:clamp(46px,8.4vw,84px)}
 .city{grid-template-rows:auto minmax(260px,1fr)}
 .city .last img,.city .last .ph{max-height:44svh}
 .rec li>p:first-child{font-size:30px}
+.gd{padding-top:max(52svh,180px)}
 .crowd .n{font-size:clamp(110px,20vw,190px)}
 .crowd h2{font-size:clamp(34px,5vw,48px)}
 .end h2{font-size:clamp(56px,9vw,84px)}
