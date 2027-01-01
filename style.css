@@ -173,15 +173,23 @@ h2{font-size:clamp(64px,26vw,150px)}
 .time .r::after{background:linear-gradient(#5c061600 66vw,#5c0616 129vw)}
 .time .n{font-size:36cqw}
 .like{min-height:max(100svh,1120px)}
-.like .n{font-size:60vw}
-.like .box{width:100%}
+/* short numbers share their row with the title, so neither side stays empty */
+.like .box{width:100%;grid-template-columns:auto minmax(0,1fr);gap:18px 5vw}
+.like .box>*,.talk .tx>*{grid-column:1/-1}
+.like .n{font-size:min(68vw,76vw - 50px);grid-column:1}
+.like .box>div{grid-area:2/2;align-self:end}
+.like h3{font-size:max(44px,9.4vw);line-height:1.02}
+.like h3+p,.talk h3+p{margin-top:.4em}
 .wed{padding:64px 40px}
 .no .tx{padding:64px 20px 32px}
 .no h2{font-size:37vw}
 .no .wl{height:128vw;min-height:0}
-.talk .tx{order:-1}
+.talk .tx{order:-1;grid-template-columns:auto minmax(0,1fr);column-gap:6vw}
 .talk svg{height:auto}
-.talk .n{font-size:74vw}
+.talk .n{font-size:84vw;grid-area:2/1/4}
+.talk .tx>div{grid-area:2/2;align-self:end}
+.talk .tx>div~p{grid-area:3/2}
+.talk h3{font-size:max(44px,12.5vw);line-height:1.02}
 .city h2,.cr h2{font-size:37vw}
 .city .hd{gap:32px}
 .city{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 560px auto;padding:0}
