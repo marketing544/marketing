@@ -52,6 +52,8 @@ h1 span{display:block}
 .top .p1 .lab{grid-column:1/-1}
 .top .p1 .by+p{margin-top:10px}
 .top .p1 .n{font-size:min(34.5cqw,30svh);margin-bottom:0}
+.top .p2 img{object-position:34% 35%}
+.top .p3 .im{bottom:auto;aspect-ratio:3/4;-webkit-mask-image:linear-gradient(#000 82%,#0000);mask-image:linear-gradient(#000 82%,#0000)}
 .top h2{position:absolute;z-index:2;top:clamp(28px,5vh,48px);left:max(5vw,20px);width:min(5.4em,60vw);font-size:clamp(52px,6vw,88px)}
 
 /* time */
@@ -256,7 +258,7 @@ h1{font-size:12vw}
 @media(min-width:561px) and (max-width:720px) and (max-aspect-ratio:5/6){.hero .tx{gap:24px;padding-bottom:32px}.hero .tx p{font-size:15px;line-height:1.45}}
 @media(max-width:560px) and (max-aspect-ratio:1/1){
 .top{grid-template-columns:repeat(2,minmax(0,1fr));height:auto}
-.top article{min-height:92vw}
+.top article{min-height:122vw}
 .top .p1{grid-column:1/-1;min-height:0;display:block}
 .top .p1 .im{display:block;position:relative;aspect-ratio:2/3;inset:auto}
 .top .p1::after{background:linear-gradient(#0a040600 118vw,#0a0406 149vw)}
@@ -275,10 +277,15 @@ h1{font-size:12vw}
 .top .p1 .n{font-size:min(58cqw,30svh);margin-bottom:.12em}
 .top article:not(.p1) .n{font-size:min(37cqw,13.5svh)}
 .top article:not(.p1) h3{font-size:min(12cqw,44px)}
-.top article:not(.p1) img{object-position:50% 14%}
+.top .p2 img{object-position:40% 14%}
+.top .p3 .im{-webkit-mask-image:linear-gradient(#000 46%,#0000 66%);mask-image:linear-gradient(#000 46%,#0000 66%)}
 }
+@media(min-width:561px) and (min-aspect-ratio:5/6) and (max-aspect-ratio:6/5){.top .p3 .im{-webkit-mask-image:linear-gradient(#000 30%,#0000 45%);mask-image:linear-gradient(#000 30%,#0000 45%)}}
 /* very wide windows: keep the whole 2026 in view */
-@media(min-aspect-ratio:21/10){.hero picture img{object-position:50% 22%}}
+@media(min-aspect-ratio:21/10){
+.hero picture img{object-position:50% 22%}
+.top .p3 .im{width:min(100%,54svh);margin-inline:auto;-webkit-mask-image:linear-gradient(#000 76%,#0000 92%),linear-gradient(90deg,#0000,#000 9%,#000 91%,#0000);mask-image:linear-gradient(#000 76%,#0000 92%),linear-gradient(90deg,#0000,#000 9%,#000 91%,#0000);-webkit-mask-composite:source-in;mask-composite:intersect}
+}
 @media(min-aspect-ratio:9/4){
 .hero picture{inset:0 auto 0 calc(50% - 107svh);width:214svh;-webkit-mask-image:linear-gradient(90deg,#0000,#000 14%,#000 86%,#0000);mask-image:linear-gradient(90deg,#0000,#000 14%,#000 86%,#0000)}
 }
@@ -340,6 +347,8 @@ h2{font-size:clamp(46px,8.4vw,84px)}
 @supports(animation-timeline:view()){
 .top .im>img{animation:pan linear both;animation-timeline:view();animation-range:entry 0% exit 100%}
 @keyframes pan{from{transform:scale(1.18) translateY(-4%)}to{transform:scale(1.02) translateY(2%)}}
+.top .p3 .im>img{animation-name:grow;transform-origin:50% 0}
+@keyframes grow{from{transform:scale(1.1)}to{transform:none}}
 .yrs span{animation:up linear both;animation-timeline:view();animation-range:entry 0% entry 90%}
 @keyframes up{from{transform:translateY(.5em)}to{transform:none}}
 }}

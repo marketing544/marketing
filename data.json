@@ -1,21 +1,22 @@
 {
- "final": false,
- "updated": "Dec 31, 11 AM ET (messages: 8:30 PM ET)",
- "messages": 11025092,
- "works": 4164,
- "likes": 30209,
- "hours": 171189,
+ "final": true,
+ "updated": "Dec 31, midnight ET",
+ "messages": 11106280,
+ "works": 4231,
+ "likes": 31332,
+ "hours": 175881,
  "authors": {
   "BBurangcis": "49f1e649-7815-4b50-aabe-227621d5c44f",
   "Bianca": "37ab442b-8d2e-47fb-972e-1ae7f10a7f81",
   "MissZolan": "4e7663f6-a55e-4521-b9f1-23cfe263ed42",
   "Clarixo": "db7dd7be-f0b2-4257-af34-9845c10fe25e",
   "Xdaisy": "8c34d8a8-4117-48fc-a88e-c0d5eb991b41",
-  "Tammy.": "1b89aa38-f762-48de-89bc-58c917b894dd",
   "Raonlee": "86ccccae-7b79-4224-87c4-91cf691fd13c",
   "Taemoonie": "9eb5a525-d06d-49a5-922d-73c1d618f8d5",
   "Takara": "65d505a8-2c23-4fa2-b890-3c49f4aec7aa",
-  "SpicyChatRae": "59cfda14-53a5-4036-bbf3-ec514d5a6759"
+  "SpicyChatRae": "59cfda14-53a5-4036-bbf3-ec514d5a6759",
+  "Norie": "6cdc0b89-8c5a-453b-a896-76babac067f9",
+  "Vaelara": "c10048c4-84d3-48b6-af28-986d29ba7c69"
  },
  "top_chat": [
   {
@@ -23,33 +24,33 @@
    "t": "Your Dominant : 69 days",
    "by": "BBurangcis",
    "multi": true,
-   "n": 255508
+   "n": 256837
   },
   {
    "id": "db8e635e-6c4a-5d8c-9bd8-a9a5aa1814b5",
    "t": "Hunter Vance (Venom)",
    "by": "Bianca",
-   "n": 235595
+   "n": 236217
   },
   {
-   "id": "06be27ed-7a17-4be2-9864-6600715646e9",
-   "t": "Geordano Ziegler",
-   "by": "MissZolan",
-   "n": 231929
+   "id": "ce1389e5-a383-4e2f-be75-d26499dba099",
+   "t": "BDSM Doms | Submissive",
+   "by": "Norie",
+   "n": 233725
   }
  ],
  "time": {
   "id": "db8e635e-6c4a-5d8c-9bd8-a9a5aa1814b5",
   "t": "Hunter Vance (Venom)",
   "by": "Bianca",
-  "n": 4031
+  "n": 4070
  },
  "liked": {
   "id": "d349dd95-abf5-4936-bf7c-4e9aee6fc188",
   "t": "Your Dominant : 69 days",
   "by": "BBurangcis",
   "multi": true,
-  "n": 404
+  "n": 411
  },
  "commented": {
   "id": "913eeb1f-7a1a-4870-a3b7-33e7187ac3bd",
@@ -61,32 +62,32 @@
   "id": "8833e75a-a5c0-481c-8df8-d14adb57c7df",
   "t": "Leander Rourke",
   "by": "Xdaisy",
-  "n": 137
+  "n": 140
  },
  "refused": {
   "id": "f53354b0-4f5e-47c2-b7ab-f500cf2c7800",
   "t": "Best friend's dad and his friend",
   "by": "Xdaisy",
-  "n": 803
+  "n": 1265
  },
  "last": {
-  "id": "94512972-a8e9-4550-9640-aa0eda654542",
-  "t": "The Siren's Choice",
-  "by": "Tammy.",
+  "id": "7f8e7e50-1684-4e11-a5a4-629a71ecb578",
+  "t": "Rory | Locked In",
+  "by": "Vaelara",
   "multi": false,
-  "time": "10:44 AM ET"
+  "time": "11:44 PM ET"
  },
  "cr_chats": {
   "by": [
    "MissZolan"
   ],
-  "n": 1086990
+  "n": 1092518
  },
  "cr_follow": {
   "by": [
    "Raonlee"
   ],
-  "n": 222
+  "n": 225
  },
  "cr_most": {
   "by": [
@@ -117,28 +118,28 @@
   "by": "SpicyChatRae",
   "n": 26901
  },
- "u1000": 1290,
+ "u1000": 1302,
  "u10rooms": 66,
  "pair": {
   "id": "913eeb1f-7a1a-4870-a3b7-33e7187ac3bd",
   "t": "Marco & Collin || DENIAL IS A RIVER IN EGYPT",
-  "n": 16052
+  "n": 16075
  },
  "calls_user": 30,
  "streak": {
   "id": "db8e635e-6c4a-5d8c-9bd8-a9a5aa1814b5",
   "t": "Hunter Vance (Venom)",
-  "n": 41
+  "n": 42
  },
- "most_met": 285,
+ "most_met": 288,
  "names": [
   [
    "Adrian",
-   41
+   42
   ],
   [
    "Dante",
-   32
+   31
   ],
   [
    "Lucien",
